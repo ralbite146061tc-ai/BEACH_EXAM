@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Reserve your stay at Mykaela Beach Resort — Mabini, Davao de Oro, Philippines Day visits, overnight stays, cottage rentals and special events.">
+<title>Reserve — Mykaela Beach Resort</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<header>
+  <div class="hi">
+    <a href="index.html"><span class="logo-m">Mykaela</span><span class="logo-s">Beach Resort · Mabini, Davao de Oro</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="overview.html">Overview</a></li>
+        <li><a href="information.html">Information</a></li>
+        <li class="ncta"><a href="reserve.html" class="on">Reserve Now</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="ph">
+    <div class="si">
+      <nav class="bc" aria-label="Breadcrumb"><a href="index.html">Home</a><span>›</span><span>Reserve</span></nav>
+      <div class="badge">🏖️ Secure Your Spot</div>
+      <h1>Make a <em>Reservation</em></h1>
+      <p>Fill out the form and we'll confirm your Mabini beach getaway</p>
+    </div>
+  </div>
+
+  <section class="bg-sm" aria-labelledby="res-h">
+    <div class="si">
+      <div class="reserve-layout">
+
+        <!-- FORM -->
+        <div>
+          <div class="form-card">
+            <div class="form-head">
+              <h2 id="res-h">Reservation Form</h2>
+              <p>All fields marked <span class="req">*</span> are required.</p>
+            </div>
+            <div class="form-body">
+              <form method="post" action="#" aria-label="Reservation form">
+
+                <!-- PERSONAL INFO -->
+                <fieldset>
+                  <legend>Personal Information</legend>
+                  <div class="fst">👤 Personal Information</div>
+                  <div class="frow">
+                    <div class="fg">
+                      <label class="fl" for="fname">First Name <span class="req">*</span></label>
+                      <input type="text" id="fname" name="first_name" class="fc" placeholder="e.g. Maria" required autocomplete="given-name" aria-required="true">
+                    </div>
+                    <div class="fg">
+                      <label class="fl" for="lname">Last Name <span class="req">*</span></label>
+                      <input type="text" id="lname" name="last_name" class="fc" placeholder="e.g. Santos" required autocomplete="family-name" aria-required="true">
+                    </div>
+                  </div>
+                  <div class="fg">
+                    <label class="fl" for="city">City / Municipality</label>
+                    <input type="text" id="city" name="city" class="fc" placeholder="e.g. Davao City" autocomplete="address-level2">
+                  </div>
+                </fieldset>
+
+                <!-- CONTACT METHOD -->
+                <fieldset style="margin-top:1.8rem">
+                  <legend>Contact Information</legend>
+                  <div class="fst">📲 Preferred Contact Method</div>
+                  <div class="fg">
+                    <div class="fl" id="cm-lbl">Choose Contact Method <span class="req">*</span></div>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:.55rem" role="radiogroup" aria-labelledby="cm-lbl">
+                      <label class="cm" for="c-phone" title="Mobile Number"><input type="radio" id="c-phone" name="contact_method" value="phone" required aria-required="true"><span class="cmi">📱</span><span>Phone</span></label>
+                      <label class="cm" for="c-email" title="Email"><input type="radio" id="c-email" name="contact_method" value="email"><span class="cmi">📧</span><span>Email</span></label>
+                      <label class="cm" for="c-fb" title="Facebook"><input type="radio" id="c-fb" name="contact_method" value="facebook"><span class="cmi">📘</span><span>Facebook</span></label>
+                      <label class="cm" for="c-ig" title="Instagram"><input type="radio" id="c-ig" name="contact_method" value="instagram"><span class="cmi">📸</span><span>Instagram</span></label>
+                      <label class="cm" for="c-tg" title="Telegram"><input type="radio" id="c-tg" name="contact_method" value="telegram"><span class="cmi">✈️</span><span>Telegram</span></label>
+                      <label class="cm" for="c-vb" title="Viber"><input type="radio" id="c-vb" name="contact_method" value="viber"><span class="cmi">💬</span><span>Viber</span></label>
+                    </div>
+                  </div>
+                  <div class="frow">
+                    <div class="fg">
+                      <label class="fl" for="mobile">Mobile Number</label>
+                      <input type="tel" id="mobile" name="mobile" class="fc" placeholder="09XX XXX XXXX" autocomplete="tel" pattern="[0-9+\-\s]{7,15}">
+                    </div>
+                    <div class="fg">
+                      <label class="fl" for="contact-detail">Email / Username / Account</label>
+                      <input type="text" id="contact-detail" name="contact_detail" class="fc" placeholder="e.g. @mariasantos or email@mail.com">
+                    </div>
+                  </div>
+                </fieldset>
+
+                <!-- STAY DETAILS -->
+                <fieldset style="margin-top:1.8rem">
+                  <legend>Stay Details</legend>
+                  <div class="fst">🏖️ Stay Details</div>
+
+                  <div class="fg">
+                    <div class="fl" id="st-lbl">Type of Stay <span class="req">*</span></div>
+                    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem" role="radiogroup" aria-labelledby="st-lbl">
+                      <label class="stc" for="s-day"><input type="radio" id="s-day" name="stay_type" value="day" required aria-required="true"><div class="sci">☀️</div><div class="scn">Day Visit</div><div class="scp">₱50/pax</div></label>
+                      <label class="stc" for="s-night"><input type="radio" id="s-night" name="stay_type" value="overnight"><div class="sci">🌙</div><div class="scn">Overnight</div><div class="scp">₱200/pax</div></label>
+                      <label class="stc" for="s-multi"><input type="radio" id="s-multi" name="stay_type" value="extended"><div class="sci">📅</div><div class="scn">Multi-Day</div><div class="scp">Custom Rate</div></label>
+                    </div>
+                  </div>
+
+                  <div class="fg">
+                    <div class="fl">Number of Days</div>
+                    <div class="dc">
+                      <button type="button" class="db" aria-label="Decrease days" onclick="var v=document.getElementById('nd');if(v.value>1)v.value=parseInt(v.value)-1;document.getElementById('nd-show').textContent=v.value">−</button>
+                      <div><div class="dd" id="nd-show" aria-live="polite">1</div></div>
+                      <button type="button" class="db" aria-label="Increase days" onclick="var v=document.getElementById('nd');if(v.value<14)v.value=parseInt(v.value)+1;document.getElementById('nd-show').textContent=v.value">+</button>
+                      <input type="hidden" id="nd" name="num_days" value="1" min="1" max="14">
+                    </div>
+                  </div>
+
+                  <div class="frow">
+                    <div class="fg">
+                      <label class="fl" for="arr">Arrival Date <span class="req">*</span></label>
+                      <input type="date" id="arr" name="arrival_date" class="fc" required aria-required="true">
+                    </div>
+                    <div class="fg">
+                      <label class="fl" for="dep">Departure Date</label>
+                      <input type="date" id="dep" name="departure_date" class="fc">
+                    </div>
+                  </div>
+
+                  <!-- GUEST COUNT -->
+                  <div class="fg">
+                    <div class="fl">Number of Guests <span class="req">*</span></div>
+                    <div style="background:var(--sl);border-radius:var(--r);padding:.4rem 1.1rem;border:2px solid var(--op)">
+                      <div class="gr"><div class="gri"><strong>Adults</strong><span>Ages 18 and above</span></div><div class="dc"><button type="button" class="db" style="width:30px;height:30px;font-size:1rem" aria-label="Decrease adults" onclick="var v=document.getElementById('ad');if(v.value>1)v.value=parseInt(v.value)-1;document.getElementById('ad-s').textContent=v.value">−</button><span id="ad-s" aria-live="polite" style="font-family:var(--fd);font-size:1.5rem;font-weight:700;color:var(--od);min-width:1.5ch;text-align:center">1</span><button type="button" class="db" style="width:30px;height:30px;font-size:1rem" aria-label="Increase adults" onclick="var v=document.getElementById('ad');v.value=parseInt(v.value)+1;document.getElementById('ad-s').textContent=v.value">+</button><input type="hidden" id="ad" name="adults" value="1" min="1"></div></div>
+                      <div class="gr"><div class="gri"><strong>Children</strong><span>Ages 4–17</span></div><div class="dc"><button type="button" class="db" style="width:30px;height:30px;font-size:1rem" aria-label="Decrease children" onclick="var v=document.getElementById('ch');if(v.value>0)v.value=parseInt(v.value)-1;document.getElementById('ch-s').textContent=v.value">−</button><span id="ch-s" aria-live="polite" style="font-family:var(--fd);font-size:1.5rem;font-weight:700;color:var(--od);min-width:1.5ch;text-align:center">0</span><button type="button" class="db" style="width:30px;height:30px;font-size:1rem" aria-label="Increase children" onclick="var v=document.getElementById('ch');v.value=parseInt(v.value)+1;document.getElementById('ch-s').textContent=v.value">+</button><input type="hidden" id="ch" name="children" value="0" min="0"></div></div>
+                      <div class="gr"><div class="gri"><strong>Toddlers</strong><span>Ages 0–3 (free)</span></div><div class="dc"><button type="button" class="db" style="width:30px;height:30px;font-size:1rem" aria-label="Decrease toddlers" onclick="var v=document.getElementById('td2');if(v.value>0)v.value=parseInt(v.value)-1;document.getElementById('td2-s').textContent=v.value">−</button><span id="td2-s" aria-live="polite" style="font-family:var(--fd);font-size:1.5rem;font-weight:700;color:var(--od);min-width:1.5ch;text-align:center">0</span><button type="button" class="db" style="width:30px;height:30px;font-size:1rem" aria-label="Increase toddlers" onclick="var v=document.getElementById('td2');v.value=parseInt(v.value)+1;document.getElementById('td2-s').textContent=v.value">+</button><input type="hidden" id="td2" name="toddlers" value="0" min="0"></div></div>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <!-- EXTRAS -->
+                <fieldset style="margin-top:1.8rem">
+                  <legend>Extras and Notes</legend>
+                  <div class="fst">✨ Extras & Add-Ons</div>
+                  <div class="fg">
+                    <div class="fl">Optional Add-Ons</div>
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:.55rem">
+                      <label class="eo"><input type="checkbox" name="extras" value="cottage" aria-label="Cottage rental">🏡 Cottage (+₱300)</label>
+                      <label class="eo"><input type="checkbox" name="extras" value="umbrella" aria-label="Umbrella">⛱️ Umbrella (+₱50)</label>
+                      <label class="eo"><input type="checkbox" name="extras" value="event" aria-label="Event setup">🎉 Event/Party Setup</label>
+                      <label class="eo"><input type="checkbox" name="extras" value="teambuilding" aria-label="Team building">🏢 Team Building</label>
+                      <label class="eo"><input type="checkbox" name="extras" value="birthday" aria-label="Birthday">🎂 Birthday Celebration</label>
+                      <label class="eo"><input type="checkbox" name="extras" value="other" aria-label="Other">📝 Other (see notes)</label>
+                    </div>
+                  </div>
+                  <div class="fg">
+                    <label class="fl" for="purpose">Purpose of Visit</label>
+                    <select id="purpose" name="purpose" class="fc">
+                      <option value="" disabled selected>Select a purpose…</option>
+                      <option value="leisure">Leisure / Family outing</option>
+                      <option value="birthday">Birthday celebration</option>
+                      <option value="anniv">Anniversary / Date</option>
+                      <option value="reunion">Reunion (family/barkada)</option>
+                      <option value="teambuilding">Team building / Company event</option>
+                      <option value="school">School / Organization trip</option>
+                      <option value="wedding">Beach wedding / Ceremony</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                  <div class="fg">
+                    <label class="fl" for="notes">Special Requests / Notes</label>
+                    <textarea id="notes" name="notes" class="fc" rows="3" placeholder="Any special needs, requests, or questions about your stay in Mabini, Davao Oriental…" style="resize:vertical"></textarea>
+                  </div>
+                </fieldset>
+
+                <!-- TERMS & SUBMIT -->
+                <div style="margin-top:1.8rem;padding-top:1.4rem;border-top:2px solid var(--op)">
+                  <label style="display:flex;align-items:flex-start;gap:.75rem;margin-bottom:1.1rem;cursor:pointer">
+                    <input type="checkbox" name="terms" required aria-required="true" style="margin-top:3px;accent-color:var(--ol)">
+                    <span style="font-size:.85rem;color:var(--tm);line-height:1.65">I understand this is a reservation request. Mykaela Beach Resort will contact me via my chosen method to <strong>confirm availability and finalize booking</strong>. Rates subject to confirmation.</span>
+                  </label>
+                  <button type="submit" class="sub-btn">🏖️ &nbsp; Submit Reservation Request</button>
+                  <p style="font-size:.76rem;color:var(--tl);text-align:center;margin-top:.8rem;line-height:1.6">We respond within <strong>24 hours</strong>. Questions? Message us on <a href="information.html#social" style="color:var(--ol)">Facebook or Instagram</a>.</p>
+                </div>
+
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside class="rsb" aria-label="Reservation info">
+
+          <div class="bg-oc" style="border-radius:var(--r);padding:1.7rem">
+            <h3 style="font-family:var(--fd);font-size:1rem;font-weight:700;color:var(--su);margin-bottom:.85rem;padding-bottom:.5rem;border-bottom:1px solid rgba(255,255,255,.2)">Quick Pricing</h3>
+            <div style="display:flex;flex-direction:column;gap:0">
+              <div style="display:flex;justify-content:space-between;padding:.48rem 0;border-bottom:1px dashed rgba(255,255,255,.13)"><span style="font-size:.85rem;color:rgba(255,255,255,.72)">☀️ Day Visit</span><span style="font-family:var(--fd);font-size:.95rem;font-weight:700;color:#fff">₱50/pax</span></div>
+              <div style="display:flex;justify-content:space-between;padding:.48rem 0;border-bottom:1px dashed rgba(255,255,255,.13)"><span style="font-size:.85rem;color:rgba(255,255,255,.72)">🌙 Overnight</span><span style="font-family:var(--fd);font-size:.95rem;font-weight:700;color:#fff">₱200/pax</span></div>
+              <div style="display:flex;justify-content:space-between;padding:.48rem 0;border-bottom:1px dashed rgba(255,255,255,.13)"><span style="font-size:.85rem;color:rgba(255,255,255,.72)">🏡 Cottage</span><span style="font-family:var(--fd);font-size:.95rem;font-weight:700;color:#fff">₱300</span></div>
+              <div style="display:flex;justify-content:space-between;padding:.48rem 0"><span style="font-size:.85rem;color:rgba(255,255,255,.72)">⛱️ Umbrella</span><span style="font-family:var(--fd);font-size:.95rem;font-weight:700;color:#fff">₱50</span></div>
+            </div>
+            <a href="information.html#pricing" class="btn bw bbl" style="margin-top:1rem;font-size:.72rem">View Full Pricing</a>
+          </div>
+
+          <div class="sb-card">
+            <h3>🕐 Opening Hours</h3>
+            <ul class="il">
+              <li><span class="ic">☀️</span><span><strong>Mon–Fri:</strong> 6:00 AM – 8:00 PM</span></li>
+              <li><span class="ic">🌅</span><span><strong>Sat/Sun/Holidays:</strong> 5:30 AM – 9:00 PM</span></li>
+              <li><span class="ic">🌙</span><span>Overnight check-out by 9:00 AM</span></li>
+            </ul>
+          </div>
+
+          <div class="sb-card">
+            <h3>📍 Location</h3>
+            <ul class="il">
+              <li><span class="ic">📍</span><span>Mabini, Davao de Oro<br>Philippines 8807</span></li>
+              <li><span class="ic">📘</span><span><a href="https://facebook.com" target="_blank" rel="noopener" style="color:var(--om);font-weight:600">Message on Facebook</a></span></li>
+              <li><span class="ic">📸</span><span><a href="https://instagram.com" target="_blank" rel="noopener" style="color:var(--om);font-weight:600">Follow on Instagram</a></span></li>
+            </ul>
+          </div>
+
+          <div class="sb-card">
+            <h3>🎒 What to Bring</h3>
+            <ul class="il">
+              <li><span class="ic">👙</span><span>Swimwear & change of clothes</span></li>
+              <li><span class="ic">🧴</span><span>Sunscreen & after-sun lotion</span></li>
+              <li><span class="ic">🥾</span><span>Sandals / waterproof footwear</span></li>
+              <li><span class="ic">🍱</span><span>Packed meals (corkage ₱100)</span></li>
+              <li><span class="ic">📸</span><span>Camera for memories!</span></li>
+            </ul>
+          </div>
+
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ASSURANCE -->
+  <section class="bg-oc" style="padding:3rem 1.5rem" aria-label="Booking assurance">
+    <div class="si">
+      <div class="g3" style="text-align:center">
+        <div><div style="font-size:2.2rem;margin-bottom:.6rem">⚡</div><h3 style="font-family:var(--fn);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--su);margin-bottom:.4rem">Fast Response</h3><p style="font-size:.84rem;color:rgba(255,255,255,.72)">We confirm reservations within 24 hours via your chosen method.</p></div>
+        <div><div style="font-size:2.2rem;margin-bottom:.6rem">🤝</div><h3 style="font-family:var(--fn);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--su);margin-bottom:.4rem">Flexible Booking</h3><p style="font-size:.84rem;color:rgba(255,255,255,.72)">Need to reschedule? Just message us — we'll work it out together.</p></div>
+        <div><div style="font-size:2.2rem;margin-bottom:.6rem">❤️</div><h3 style="font-family:var(--fn);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--su);margin-bottom:.4rem">Dabawenyo Warmth</h3><p style="font-size:.84rem;color:rgba(255,255,255,.72)">Every guest welcomed like family. That's the Mykaela promise in Mabini.</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="fi">
+    <div class="fgrid">
+      <div class="fb-brand"><span class="logo-m">Mykaela</span><span class="logo-s">Beach Resort</span><p>Tropical paradise on the shores of Mabini, Davao Oriental, Philippines 8807.</p><div class="slinks"><a href="#" class="sl2-" aria-label="Facebook">📘</a><a href="#" class="sl2-" aria-label="Instagram">📷</a></div></div>
+      <nav aria-label="Footer"><div class="fc-col"><h4>Navigate</h4><ul><li><a href="index.html">Home</a></li><li><a href="history.html">History</a></li><li><a href="overview.html">Overview</a></li><li><a href="information.html">Information</a></li><li><a href="reserve.html">Reserve</a></li></ul></div></nav>
+      <div class="fc-col"><h4>Experiences</h4><ul><li><a href="overview.html#beach">Beach</a></li><li><a href="overview.html#leisure">Leisure</a></li><li><a href="overview.html#adventure">Adventure</a></li><li><a href="overview.html#culture">Culture</a></li><li><a href="overview.html#features">Special Features</a></li></ul></div>
+      <address class="fc-col"><h4>Location</h4><p>📍 Purok 10 - Brgy. Del Pilar, Mabini, Davao de Oro<br>Philippines <br><br>📘 Facebook Page<br>📸 Instagram Page</p></address>
+    </div>
+    <div class="fbot"><p>© 2026 Mykaela Beach Resort · Mabini, Davao de Oro</p><p>Made with 🌊 by the sea.</p></div>
+  </div>
+</footer>
+</body>
+</html>
